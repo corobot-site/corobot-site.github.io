@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>世界模型在争一个接口 · Corobot</title><meta name="description" content="RoboScience 的 WorldFlow 把视频与物体三维轨迹作为并列模态同时生成。真机 12 项任务里，轨迹正确率从 25.0% 升到 97.2%，操作成功率从 11.1% 升到 66.7%。它押的注是：3D 轨迹可以成为跨本体的通用接口。"><link rel="canonical" href="https://corobot.com/articles/worldflow-3d-dynamics/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="世界模型在争一个接口 · Corobot"><meta property="og:description" content="RoboScience 的 WorldFlow 把视频与物体三维轨迹作为并列模态同时生成。真机 12 项任务里，轨迹正确率从 25.0% 升到 97.2%，操作成功率从 11.1% 升到 66.7%。它押的注是：3D 轨迹可以成为跨本体的通用接口。"><meta property="og:url" content="https://corobot.com/articles/worldflow-3d-dynamics/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="世界模型在争一个接口 · Corobot"><meta name="twitter:description" content="RoboScience 的 WorldFlow 把视频与物体三维轨迹作为并列模态同时生成。真机 12 项任务里，轨迹正确率从 25.0% 升到 97.2%，操作成功率从 11.1% 升到 66.7%。它押的注是：3D 轨迹可以成为跨本体的通用接口。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.11.24 · 共 30 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.11.24 · 共 30 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">RESEARCH NOTE ｜ 具身智能</span></div><h1 class="title">世界模型在争一个接口</h1><p class="deck">RoboScience 的 WorldFlow 把视频与物体三维轨迹作为并列模态同时生成。真机 12 项任务里，轨迹正确率从 25.0% 升到 97.2%，操作成功率从 11.1% 升到 66.7%。它押的注是：3D 轨迹可以成为跨本体的通用接口。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-11-24</span><span>阅读 6 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>世界模型这个词最近被用得有点泛滥，但只要看各家的输出是什么，路线立刻分开：</p>
+<ul>
+<li><strong>视频生成派</strong>：输出「下一帧画面」。模型能想象未来，但画面里的三维结构是隐式的，机器人拿不到可直接执行的位姿。</li>
+<li><strong>三维静态重建派</strong>：能还原空间结构，却预测不了物体怎么动。</li>
+<li><strong>三维动态派</strong>：直接预测物体在三维空间里的连续轨迹。</li>
+</ul>
+<p>RoboScience 的 WorldFlow 走的是第三条。</p>
+<h2 id="01--它到底做了什么">01 · 它到底做了什么</h2>
+<p>论文的设定很直接：给定语言指令、当前观测画面和目标物体，模型同时预测两样东西——<strong>未来视频</strong>和<strong>物体的三维运动轨迹</strong>。</p>
+<p>实现上，它把 3D 位移参数化成与视频网格对齐的连续「位移 token」，用一个混合 Transformer（MoT）骨干在整流流目标下同时去噪两个模态。这样做的效果是，几何动态与视觉演化被显式绑在一起，而不是先生成视频、再从视频里反推轨迹。</p>
+<p>预训练规模是 144 万组物体级样本，来自 17 个数据源，覆盖仿真与真实场景。评测集 WorldFlowBench 有 1,678 个样本、11 个数据源，包含空间推理任务。</p>
+<p>指标上，它在三个评测集上的平均位移误差（ADE）与终点位移误差（FDE）都是同类学习型方法里最低的；在较难的空间认知集上，ADE 为 0.060 米，比最强外部基线低 54.2%。相比只用运动监督的版本，ADE 与 FDE 分别下降 55.9% 和 68.5%。</p>
+<p>但这些数字都还停留在「预测准不准」的层面。真正有说服力的是真机。</p>
+<h2 id="02--111-到-667-意味着什么">02 · 11.1% 到 66.7% 意味着什么</h2>
+<p>真机实验有 12 项任务，覆盖三类能力：抓取放置、物体堆叠、空间理解（相对位置摆放）。</p>
+<p>关键变量被控制住了：对比模型 μ₀ 和 WorldFlow 共用<strong>同一套抓取与控制系统</strong>，唯一的差别就是「谁提供物体运动预测」。这样比出来的差距，才归因于模型本身。</p>
+<p>结果：</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>μ₀</th>
+<th>WorldFlow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>生成正确轨迹的概率</td>
+<td>25.0%</td>
+<td>97.2%</td>
+</tr>
+<tr>
+<td>真机操作成功率</td>
+<td>11.1%</td>
+<td>66.7%</td>
+</tr>
+</tbody>
+</table>
+<p>第一行说明的是「想得对不对」，第二行说明的是「做不做得成」。从 11.1% 到 66.7% 是六倍提升，但 66.7% 这个绝对值必须冷静看：<strong>在产线上，三分之一的失败率是不可接受的</strong>。</p>
+<p>所以更准确的解读是：这条技术路线被验证有效，但离可用还有距离。它证明的是「把 3D 轨迹当接口，比把视频当接口更直接地改善操作」，而不是「世界模型已经能上产线」。</p>
+<h2 id="03--接口才是真正的赌注">03 · 「接口」才是真正的赌注</h2>
+<p>这篇论文最有意思的地方不在分数，在它对接口的选择。</p>
+<p>大多数世界模型的隐含假设是：只要生成得足够像，下游自然能用。但机器人控制系统需要的不是「像」，而是「物体去哪、从哪过、什么时候接触」。</p>
+<p>以三维轨迹作为中间表示，带来两个直接好处：</p>
+<p><strong>第一，跨本体可迁移。</strong> 同一个任务，四足、轮式、双臂、人形，运动学完全不同，但「把这个盒子放到那个半透明盒子上」的物体轨迹是一样的。轨迹成了共同语言，各本体再用自己的控制器去执行。</p>
+<p><strong>第二，可验证。</strong> 轨迹对不对，可以直接测——终点误差、碰撞、可达性。而「视频生成得好不好」很难有客观标准，容易变成刷视觉指标。</p>
+<p>这一点和国内的产业现实是对得上的：整机形态还没收敛，如果模型绑定在某一种本体的动作空间上，换个本体就要重训。用物体轨迹做接口，等于是把「模型层」和「本体层」解耦。</p>
+<h2 id="04--同一周的三个对手">04 · 同一周的三个对手</h2>
+<p>这不是孤立的技术发布。同一周里，华为云 CloudRobo-WM1.2 在两项评测登顶并给出开放权重的时间表，谷歌的 Genie 4 与 Gemini 4 Neon 同期落地。</p>
+<p>三家的共同点是：都在解决「让模型先想清楚，再让机器人动」这件事。不同点在于输出格式——视频、轨迹、还是直接的动作 token。</p>
+<p>这个分歧短期内不会收敛，因为还没有一个统一的评测标准能把它们放在同一张表上。各家各测各的 benchmark，是这一阶段的常态。工信部 11 月 16 日那批标准里，能力分级解决的是整机层面的评价，世界模型这一层还没有对应的尺子。</p>
+<h2 id="05--该记住的一件事">05 · 该记住的一件事</h2>
+<p>看到 97.2% 这种数字时，第一反应应该是问：<strong>测试集是谁建的、任务是谁设计的、失败样本怎么算的</strong>。</p>
+<p>这一轮世界模型的进步是真实的，但它们的评价体系仍高度依赖团队自建。在第三方基准出现之前，任何「第一」都只能当作参考。</p>
+<blockquote>
+<p>视频模型让人看见未来，</p>
+<p>轨迹模型让人走到未来。</p>
+<p>前者取悦眼睛，后者取悦控制器。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据 RoboScience 论文《WorldFlow: Joint Video and 3D Motion Prediction via Large-Scale Pretraining》（arXiv 2610.39278v2）与新浪财经 2026-11-20、C114Pro 2026-11-21 报道整理。真机对比对象为运动预测模型 μ₀，两者共用同一套抓取与控制系统；12 项任务覆盖抓取放置、堆叠与空间理解三类；预训练规模 1.44 million 样本、17 个数据源，WorldFlowBench 为 1,678 个评估样本、11 个数据源（不同报道对数据源数目的表述略有差异）。成功率与轨迹准确率均为该团队实验口径。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/huawei-wm12-weights/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">说好的开源，这次给了日期</h3></a><a href="/articles/infiforce-atombrain/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">数千万的融资，近百亿的估值</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.11.24 · 共 30 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>

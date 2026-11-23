@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 21 Nov 2026 01:41:35 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 23:47:20 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>世界模型在争一个接口</title>
+      <link>https://corobot.com/articles/worldflow-3d-dynamics/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/worldflow-3d-dynamics/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>RoboScience 的 WorldFlow 把视频与物体三维轨迹作为并列模态同时生成。真机 12 项任务里，轨迹正确率从 25.0% 升到 97.2%，操作成功率从 11.1% 升到 66.7%。它押的注是：3D 轨迹可以成为跨本体的通用接口。</description>
+    </item>
+    <item>
+      <title>从「一机难求」到「热场必备」</title>
+      <link>https://corobot.com/articles/robot-performance-economy/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/robot-performance-economy/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>调查显示，机器人租赁平台的订单里商业营销占 25%、娱乐表演占 27%，科研教育与展演构成当前出货基本盘。头部机型单场出场费两三万元，仍要排队。机器人最先跑通的生意，是表演。</description>
+    </item>
+    <item>
+      <title>11 秒一件，两年回本：机器人终于开始算账</title>
+      <link>https://corobot.com/articles/micro-i-sf-express/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/micro-i-sf-express/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <category>协作机械臂</category>
+      <description>微亿智造与顺丰签署战略合作，把应用从单点码笼扩到中转场全链路。吴江场地约 11 秒一件、容积率 70% 以上、部署两周、约两年回收；鄂州航空枢纽对 50 公斤级大件抓取准确率 99.5%。</description>
+    </item>
+    <item>
+      <title>一个零件吃掉 15% 的成本，而且只有一家说了算</title>
+      <link>https://corobot.com/articles/linktouch-sixaxis/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/linktouch-sixaxis/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>蓝点触控完成数亿元 D3 轮，14 家机构联合投资，半年累计融资超 10 亿元。六维力传感器占人形机器人 BOM 约 15%，这家公司占据国内 80.3% 的份额，前三名合计 92.8%。</description>
+    </item>
+    <item>
+      <title>说好的开源，这次给了日期</title>
+      <link>https://corobot.com/articles/huawei-wm12-weights/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/huawei-wm12-weights/</guid>
+      <pubDate>Tue, 24 Nov 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>华为云 CloudRobo-WM1.2 在 RoboTwin 2.0、LiberoPro 2.0 两项评测登顶，并给出 11 月 30 日开放权重与后训练代码的时间点。11 月 16 日我们写过「权重还没出现」，现在可以按三条标准验收了。</description>
+    </item>
     <item>
       <title>人形机器人第一次有了「等级」</title>
       <link>https://corobot.com/articles/miit-humanoid-standards/</link>

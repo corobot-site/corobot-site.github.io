@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>说好的开源，这次给了日期 · Corobot</title><meta name="description" content="华为云 CloudRobo-WM1.2 在 RoboTwin 2.0、LiberoPro 2.0 两项评测登顶，并给出 11 月 30 日开放权重与后训练代码的时间点。11 月 16 日我们写过「权重还没出现」，现在可以按三条标准验收了。"><link rel="canonical" href="https://corobot.com/articles/huawei-wm12-weights/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="说好的开源，这次给了日期 · Corobot"><meta property="og:description" content="华为云 CloudRobo-WM1.2 在 RoboTwin 2.0、LiberoPro 2.0 两项评测登顶，并给出 11 月 30 日开放权重与后训练代码的时间点。11 月 16 日我们写过「权重还没出现」，现在可以按三条标准验收了。"><meta property="og:url" content="https://corobot.com/articles/huawei-wm12-weights/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="说好的开源，这次给了日期 · Corobot"><meta name="twitter:description" content="华为云 CloudRobo-WM1.2 在 RoboTwin 2.0、LiberoPro 2.0 两项评测登顶，并给出 11 月 30 日开放权重与后训练代码的时间点。11 月 16 日我们写过「权重还没出现」，现在可以按三条标准验收了。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.11.24 · 共 30 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.11.24 · 共 30 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">FOLLOW-UP ｜ 具身智能</span></div><h1 class="title">说好的开源，这次给了日期</h1><p class="deck">华为云 CloudRobo-WM1.2 在 RoboTwin 2.0、LiberoPro 2.0 两项评测登顶，并给出 11 月 30 日开放权重与后训练代码的时间点。11 月 16 日我们写过「权重还没出现」，现在可以按三条标准验收了。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-11-24</span><span>阅读 5 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>11 月 16 日，华为云发布 CloudRobo-WM1.2，称在 RoboTwin 2.0 与 LiberoPro 2.0 两项具身评测上排名第一。当时我们写的标题是《华为云的世界模型宣布开源，但权重还没出现》——发布会讲了「开源」，但截至发稿，没有下载地址，也没有代码仓库。</p>
+<p>八天之后，这件事有了新进展：11 月 30 日开放权重与后训练代码。</p>
+<p>这是「开源」从动词变成名词的一步。而这一步，恰好可以按三条标准来验收。</p>
+<h2 id="01--开源成色的三条硬标准">01 · 开源成色的三条硬标准</h2>
+<p>行业里「开源」这个词被用得很松。宣传上叫开源，实际交付可能是：一份技术报告、一个在线 demo、一套 API、一批评测分数——没有一样能让另一家公司把它部署到自己的机器上。</p>
+<p>真正的开源，需要同时满足三件事：</p>
+<p><strong>第一，权重能不能下载。</strong> 没有权重，模型就只是一个演示。权重开放意味着别人可以本地推理、可以离线跑、可以在自己的数据上微调。</p>
+<p><strong>第二，许可证允不允许商用。</strong> 有些权重开放了，但附加条款限制商用或限制再分发，实际价值大打折扣。这一条通常比第一条更少被提及，但对使用者更关键。</p>
+<p><strong>第三，后训练代码能不能跑。</strong> 只给推理权重，等于只给了「成品」；给了后训练代码，才给了「改造的能力」。机器人场景高度碎片化，能不能在自有数据上继续训练，直接决定这个模型是「能看」还是「能用」。</p>
+<p>华为这次给的措辞是「权重与后训练代码」，三点里覆盖了第一和第三。第二点——许可证——还没有公开信息。</p>
+<h2 id="02--为什么一个世界模型值得盯这么久">02 · 为什么一个世界模型值得盯这么久</h2>
+<p>因为这一轮具身智能的瓶颈，已经从「本体能不能动」转移到「数据够不够」。</p>
+<p>真实作业数据极度稀缺：一条产线一天的数据，可能还不如仿真里跑一小时多；而仿真到现实的差距（sim-to-real gap）又让纯仿真训练很难直接迁移。世界模型的作用，是在中间补一层——让模型在「想象中的物理世界」里预演，从而减少对真机数据的依赖。</p>
+<p>这也是为什么这个赛道最近特别拥挤：华为云 WM1.2、RoboScience 的 WorldFlow、谷歌的 Genie 4 与 Gemini 4 Neon，几乎挤在同一周。</p>
+<p>其中「80% 的国内具身智能企业已经选择昇腾云」这个数字，是厂商口径，需要第三方核实。但如果方向大致成立，那么华为开放权重的影响就不止是「多了一个模型」——而是国内大部分具身企业的训练底座上，多了一个可以直接改的基座。</p>
+<h2 id="03--11-月-30-日该看什么">03 · 11 月 30 日该看什么</h2>
+<p>到那天，建议只做三件事，不需要看发布会：</p>
+<ol>
+<li><strong>打开下载页</strong>，看权重文件的实际大小与格式，有没有量化版本、有没有推理脚本。</li>
+<li><strong>读许可证</strong>，重点找「商用」「再分发」「衍生模型命名」三处条款。</li>
+<li><strong>跑一遍后训练脚本</strong>，看它在什么显卡上能起、显存要求多少、官方给的示例数据集是否公开。</li>
+</ol>
+<p>三件事都过了，才叫「开源交付」。任何一件缺，都还是「开源宣布」。</p>
+<h2 id="04--一个更冷静的判断">04 · 一个更冷静的判断</h2>
+<p>即便三条全过，也不代表这个模型能直接用在产线上。</p>
+<p>评测榜第一，测的是模型在标准任务集上的表现。而真实场景的难点在长尾：光照变化、物体形变、抓取失败后的恢复、多人协同时的避让。这些在 benchmark 里通常只占很小权重。</p>
+<p>所以更合理的预期是：<strong>权重开放之后，第一批受益者不是整机厂，是做二次开发的公司和高校实验室</strong>。他们有能力在自己的场景数据上继续训练，也最能容忍一个还不完美的基座。整机厂要等的是「有人在你的场景上把它调好了」。</p>
+<p>这也是开源真正的价值：它把「一个人调」变成「很多人一起调」。</p>
+<blockquote>
+<p>宣布开源是一个动作，</p>
+<p>给出权重是一个承诺，</p>
+<p>跑通后训练才算交付。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据国泰海通 2026-11-24 研报转述、华为云 2026-11-16 发布会公开信息，以及本站 11-16 报道《华为云的世界模型宣布开源，但权重还没出现》。「11 月 30 日开放权重与后训练代码」出自研报转述，华为云尚未发布正式公告，以官方发布为准；两项 benchmark 名次为华为云自述口径；「80% 国内具身智能企业使用昇腾云」为厂商口径，需第三方交叉验证。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/worldflow-3d-dynamics/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">世界模型在争一个接口</h3></a><a href="/articles/infiforce-atombrain/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">数千万的融资，近百亿的估值</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.11.24 · 共 30 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>
