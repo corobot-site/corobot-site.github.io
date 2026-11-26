@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 23 Nov 2026 23:47:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 06:56:25 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>50 亿元的场景订单，比一百场发布会管用</title>
+      <link>https://corobot.com/articles/yizhuang-ebotday-orders/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/yizhuang-ebotday-orders/</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>北京亦庄在人形机器人开发者大会上发布「未来机域」开源社区计划：汇聚千余个开源数据集、在九大标杆场景揭榜挂帅、释放近 50 亿元应用需求。这是政策工具从给补贴转向给订单的一次明确表态。</description>
+    </item>
+    <item>
+      <title>造车的那条产线，现在开始造人</title>
+      <link>https://corobot.com/articles/xpeng-iron-production-line/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/xpeng-iron-production-line/</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>小鹏科技日发布图灵具身智能架构 VLA 3.0，IRON 无遥控上台演讲。真正值得看的是它背后的东西：1000 项车规级测试、600 多项 AI 质检、微米级装配，以及一条自动化率超 80% 的专属产线。2027 年 1 月量产，Q1 进店当导购。</description>
+    </item>
+    <item>
+      <title>110 天，从签约到交付一台人形机器人</title>
+      <link>https://corobot.com/articles/kepler-shunde-110days/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/kepler-shunde-110days/</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>开普勒机器人顺德基地 8 月 7 日签约、11 月 18 日完成工商注册、11 月 25 日首批量产交付。7000 平方米基地，设计年产能 1000—2000 台，2026 年本地实际生产计划仅 100—200 台。</description>
+    </item>
+    <item>
+      <title>5 万小时的人类干活录像，换一个 90%</title>
+      <link>https://corobot.com/articles/engineai-awaken-hi/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/engineai-awaken-hi/</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>众擎发布两个基座模型：小脑 EngineAI-BFM 用 5000 小时人类动作数据，大脑 Awaken-HI 喂了 5 万小时人类干活数据。真机干活成功率从 56.7% 升到 90%，能处理没见过的新任务。它想做的不是一台机器人，是「具身智能时代的安卓」。</description>
+    </item>
+    <item>
+      <title>卖夹爪的先去敲钟了</title>
+      <link>https://corobot.com/articles/dahuan-ipo-gripper/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/dahuan-ipo-gripper/</guid>
+      <pubDate>Thu, 26 Nov 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>大寰机器人在深圳证监局办理上市辅导备案，启动 A 股 IPO。这家做精密执行器近十年的公司累计出货超 30 万套，2025 年约 10 万台，股东里有字节跳动、IDG、启明、君联。整机公司还在烧钱，零部件厂商已经开始具备上市条件。</description>
+    </item>
     <item>
       <title>世界模型在争一个接口</title>
       <link>https://corobot.com/articles/worldflow-3d-dynamics/</link>

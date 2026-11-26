@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>5 万小时的人类干活录像，换一个 90% · Corobot</title><meta name="description" content="众擎发布两个基座模型：小脑 EngineAI-BFM 用 5000 小时人类动作数据，大脑 Awaken-HI 喂了 5 万小时人类干活数据。真机干活成功率从 56.7% 升到 90%，能处理没见过的新任务。它想做的不是一台机器人，是「具身智能时代的安卓」。"><link rel="canonical" href="https://corobot.com/articles/engineai-awaken-hi/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="5 万小时的人类干活录像，换一个 90% · Corobot"><meta property="og:description" content="众擎发布两个基座模型：小脑 EngineAI-BFM 用 5000 小时人类动作数据，大脑 Awaken-HI 喂了 5 万小时人类干活数据。真机干活成功率从 56.7% 升到 90%，能处理没见过的新任务。它想做的不是一台机器人，是「具身智能时代的安卓」。"><meta property="og:url" content="https://corobot.com/articles/engineai-awaken-hi/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="5 万小时的人类干活录像，换一个 90% · Corobot"><meta name="twitter:description" content="众擎发布两个基座模型：小脑 EngineAI-BFM 用 5000 小时人类动作数据，大脑 Awaken-HI 喂了 5 万小时人类干活数据。真机干活成功率从 56.7% 升到 90%，能处理没见过的新任务。它想做的不是一台机器人，是「具身智能时代的安卓」。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.11.26 · 共 35 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.11.26 · 共 35 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">RESEARCH NOTE ｜ 具身智能</span></div><h1 class="title">5 万小时的人类干活录像，换一个 90%</h1><p class="deck">众擎发布两个基座模型：小脑 EngineAI-BFM 用 5000 小时人类动作数据，大脑 Awaken-HI 喂了 5 万小时人类干活数据。真机干活成功率从 56.7% 升到 90%，能处理没见过的新任务。它想做的不是一台机器人，是「具身智能时代的安卓」。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-11-26</span><span>阅读 6 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>众擎这次发布会的信息量，比它的机器人外形更值得讨论。</p>
+<p>它没有只发产品，而是发了两套模型和一个定位。我先把这三样拆开。</p>
+<h2 id="01--小脑解决换台机器就摔的问题">01 · 小脑：解决“换台机器就摔”的问题</h2>
+<p>第一个模型叫 EngineAI-BFM，管运动，是“小脑”。</p>
+<p>它解决的是一个很土但很致命的问题：过去的机器人动作代码是<strong>按机型写死的</strong>。</p>
+<p>工程师调一台一米七、六十公斤的机器人走路，参数全按这个身高体重量好。换个一米五的机型，或者往它怀里塞一个几十斤的箱子，重心一变，同一套代码立刻失效，机器人当场摔倒。</p>
+<p>这在实验室无所谓，重调一遍参数就行。但到了客户现场，客户不会为了换个负载重新给你两周。</p>
+<p>BFM 的做法是让模型先“看”人类怎么动——5000 小时的真人动作数据，学出一套跟身高体重无关的运动策略。它的宣传点是“本能肌肉记忆”：载荷变了、地形变了，身体自己在瞬间调整，而不是等上层重新下发指令。</p>
+<p>这个思路在学术上不新（motion prior / 通用运动策略研究了很多年），但做到 5000 小时规模并有真机验证的团队不多。</p>
+<h2 id="02--大脑5-万小时和一个关键的能力">02 · 大脑：5 万小时，和一个关键的能力</h2>
+<p>第二个模型叫 Awaken-HI，管认知决策，是“大脑”。训练量 5 万小时人类全身干活数据，公司称是行业最大规模。</p>
+<p>它最值得注意的不是规模，是一个具体行为：<strong>掉螺丝之后，它知道该干嘛。</strong></p>
+<p>场景是这样的：你让机器人拧螺丝，它没拿住，螺丝掉在地上。传统方案下，机器人会停下来等“复位”——因为流程里没有“掉件”这个分支。Awaken-HI 会自己判断：现在该去捡，或者从备料盒拿一个新的。</p>
+<p>关键在于，这个判断不是预先训练出来的分支，是模型基于自身数据推理出来的。也就是说，换个新场景它也照样能做。</p>
+<p>这正是“泛化”的通俗解释：不是把每个意外都写进代码，而是让模型自己应对没写进去的部分。</p>
+<h2 id="03--90-该怎么读">03 · 90% 该怎么读</h2>
+<p>真机实测干活成功率从 56.7% 提到 90%。这个提升幅度很大，但三个限定条件必须一起看：</p>
+<p><strong>第一，测试任务集是什么。</strong> “干活”是个极宽的词。如果是抓取、放置、拧螺丝这类结构化工序，90% 已经不低；如果包含装配、插接这类高精度操作，90% 意味着每十次错一次，产线上不可接受。</p>
+<p><strong>第二，失败怎么算。</strong> 是“整任务失败”，还是“中途人工干预一次但仍完成”？这两个口径差很多。</p>
+<p><strong>第三，56.7% 这个起点太低了。</strong> 一个成熟的工业机器人方案，成功率通常在 99% 以上。从 56.7% 到 90% 是一次很大跨越，但 90% 才刚摸到“可用”的下限——离“可验收”还有距离。</p>
+<p>所以正确的读法是：这条路线被验证有效，但距离产线还差一个数量级的可靠性。</p>
+<h2 id="04--三条路线第一次摊开">04 · 三条路线，第一次摊开</h2>
+<p>众擎这次把定位讲得很明确：交引擎，场景方带想象。用他们的话说，是“做具身智能时代的安卓”。</p>
+<p>这句话放在行业里，正好构成三选一：</p>
+<table>
+<thead>
+<tr>
+<th>路线</th>
+<th>代表</th>
+<th>逻辑</th>
+<th>风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>交引擎</td>
+<td>众擎</td>
+<td>自己做基座模型 + 本体，场景交给伙伴</td>
+<td>伙伴是否愿意为基座付费</td>
+</tr>
+<tr>
+<td>全栈自研</td>
+<td>智元</td>
+<td>模型、本体、数据闭环全部自己做</td>
+<td>投入极重，摊薄慢</td>
+</tr>
+<tr>
+<td>借外脑</td>
+<td>宇树</td>
+<td>本体与运控自己攥住，认知接外部大模型</td>
+<td>受制于外部模型迭代节奏</td>
+</tr>
+</tbody>
+</table>
+<p>这三条没有对错，只有取舍。安卓模式能成立的前提是“足够多的厂商愿意用同一套底座”，而机器人行业的整机厂目前普遍认为自己就是那个“不可替代的底座”——这和小米当年做手机的心态完全不同。</p>
+<p>所以“安卓”这个类比最大的不确定，不在技术，在<strong>产业意愿</strong>。</p>
+<h2 id="05--数据规模这条路的天花板">05 · 数据规模这条路的天花板</h2>
+<p>还有一个更技术的问题值得记下来：5 万小时是<strong>人类的</strong>干活数据，不是机器人本体的数据。</p>
+<p>这两者的差距比听起来大：人的视角高度、运动学结构、力反馈方式，和轮式/双足机器人完全不同。用人类视频训练出来的模型，在迁移到本体上时一定要过一道“具身鸿沟”——这正是为什么很多团队用人类视频预训练之后，还是要用大量真机数据做后训练。</p>
+<p>众擎号称解决了这个问题（BFM 负责把动作映射到不同身高体重），但“映射得准不准”最终要靠真机成功率说话，而不是数据小时数。</p>
+<blockquote>
+<p>数据喂得多，模型见得广；</p>
+<p>见得广不等于做得准；</p>
+<p>做得准要靠真机上一遍遍摔出来。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据雷科技 2026-11-26 报道（众擎于 2026-11-25 在其开发者/生态大会上的发布内容）整理。「5000 小时人类动作数据」「5 万小时人类干活数据，行业最大规模训练量」「真机干活成功率 56.7% → 90%」均为公司披露口径，测试任务集与失败判定标准未公开；「投入 10 亿元」「要做具身智能时代的安卓」为 CEO 赵同阳现场表述，属战略定位而非财务事实。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/worldflow-3d-dynamics/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">世界模型在争一个接口</h3></a><a href="/articles/huawei-wm12-weights/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">说好的开源，这次给了日期</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.11.26 · 共 35 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>
