@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 26 Nov 2026 06:56:25 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:53:24 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>拿了个联合国的奖，奖名叫「可部署」</title>
+      <link>https://corobot.com/articles/zhiyuan-unido-deployable-award/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/zhiyuan-unido-deployable-award/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>北京时间 11 月 27 日，维也纳国际中心，智元凭「精灵 G2 人形机器人产线上下料方案」获得联合国工业发展组织等六家机构征集的「可部署解决方案奖」。方案已跑在龙旗科技南昌制造中心，最近还从上下料延伸到喇叭 box 精密装配。</description>
+    </item>
+    <item>
+      <title>80 毫秒的遥操作，和一句「全自主」</title>
+      <link>https://corobot.com/articles/unitree-guardian-teleoperation/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/unitree-guardian-teleoperation/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>宇树 11 月 27 日发布第三代全身遥操作系统 Embodied Avatar V3.0 Guardian：标准模式 100 毫秒、99.8% 动作同步，运动模式压到 80 毫秒、99.5%。它被定位给危险环境作业、监督式部署和策略评估，不只是采数据。</description>
+    </item>
+    <item>
+      <title>机器人拼到最后，拼的是一台机床</title>
+      <link>https://corobot.com/articles/tesla-emag-machine-tools/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/tesla-emag-machine-tools/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>特斯拉向德国联邦卡特尔局申报收购机床制造商 EMAG 部分资产，11 月 23 日提交、11 月 27 日进入第一阶段审查。EMAG 造的是加工谐波减速器柔轮、波发生器和行星齿轮的设备，齿轮公差能压到 ISO 1328 四级、跳动小于 5 微米，并且大批量维持这个精度。</description>
+    </item>
+    <item>
+      <title>门开了 100 天，队伍已经分成三截</title>
+      <link>https://corobot.com/articles/humanoid-ipo-three-tiers/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/humanoid-ipo-three-tiers/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>宇树登陆科创板 100 天后，13 家人形机器人企业的上市进程明显分层：有的已在问询关口，有的因财报过期停步，有的干脆保密递表。与此同时，11 月国内人形机器人融资只剩 13 起，还有一份越来越长的破产名单。</description>
+    </item>
+    <item>
+      <title>在一条产线上教一个月，做到 98%</title>
+      <link>https://corobot.com/articles/embodied-ai-air-98/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/embodied-ai-air-98/</guid>
+      <pubDate>Sun, 29 Nov 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>瑞士团队 Embodied AI 的 AIR，轮式、腱驱、按 ISO/TS 15066 协作安全标准设计，不需要安全围栏。它不靠离线训练好后直接部署，而是让操作员在真实产线上手把手带一个月，线缆处理可靠性达到 98%。</description>
+    </item>
     <item>
       <title>50 亿元的场景订单，比一百场发布会管用</title>
       <link>https://corobot.com/articles/yizhuang-ebotday-orders/</link>

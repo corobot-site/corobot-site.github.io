@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>在一条产线上教一个月，做到 98% · Corobot</title><meta name="description" content="瑞士团队 Embodied AI 的 AIR，轮式、腱驱、按 ISO/TS 15066 协作安全标准设计，不需要安全围栏。它不靠离线训练好后直接部署，而是让操作员在真实产线上手把手带一个月，线缆处理可靠性达到 98%。"><link rel="canonical" href="https://corobot.com/articles/embodied-ai-air-98/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="在一条产线上教一个月，做到 98% · Corobot"><meta property="og:description" content="瑞士团队 Embodied AI 的 AIR，轮式、腱驱、按 ISO/TS 15066 协作安全标准设计，不需要安全围栏。它不靠离线训练好后直接部署，而是让操作员在真实产线上手把手带一个月，线缆处理可靠性达到 98%。"><meta property="og:url" content="https://corobot.com/articles/embodied-ai-air-98/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="在一条产线上教一个月，做到 98% · Corobot"><meta name="twitter:description" content="瑞士团队 Embodied AI 的 AIR，轮式、腱驱、按 ISO/TS 15066 协作安全标准设计，不需要安全围栏。它不靠离线训练好后直接部署，而是让操作员在真实产线上手把手带一个月，线缆处理可靠性达到 98%。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.11.29 · 共 40 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.11.29 · 共 40 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">FIELD NOTE ｜ 具身智能</span></div><h1 class="title">在一条产线上教一个月，做到 98%</h1><p class="deck">瑞士团队 Embodied AI 的 AIR，轮式、腱驱、按 ISO/TS 15066 协作安全标准设计，不需要安全围栏。它不靠离线训练好后直接部署，而是让操作员在真实产线上手把手带一个月，线缆处理可靠性达到 98%。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-11-29</span><span>阅读 6 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>这家公司的做法简单到有点粗暴：不训练通用模型，不建数据工厂，就让操作员站在产线旁边，手把手教机器人干那一件事。</p>
+<p>一个月后，它在这件事上的可靠性是 98%。</p>
+<h2 id="01--机器不长这样">01 · 机器不长这样</h2>
+<p>AIR 是一台轮式机器人，不是双足。手臂用腱驱（tendon-driven），按协作机器人安全标准 ISO/TS 15066:2016 设计，因此不需要把人隔在外面的安全围栏。</p>
+<p>这两个设计选择都在做减法：</p>
+<ul>
+<li><strong>轮式而不是双足</strong>：工厂地面是平的，不需要爬楼梯、不需要走碎石路。省掉平衡控制，换来稳定性和更低的成本。</li>
+<li><strong>腱驱而不是刚性连杆</strong>：腱驱更轻、更柔顺，碰撞时的人机安全表现更好，能贴着人工作。</li>
+<li><strong>不要围栏</strong>：这是协作机器人的核心价值——和人在同一个工位，不用隔开。</li>
+</ul>
+<p>减法的反面是通用性下降。这台机器干不了楼梯、干不了户外、干不了需要蹲下钻进设备底部的活。它只能干一件事：线缆处理。</p>
+<h2 id="02--学习方式的正面冲突">02 · 学习方式的正面冲突</h2>
+<p>这是这篇文章最值得讨论的地方。</p>
+<p>目前行业主流的路线是：先在仿真和大规模数据集上预训练一个通用模型，再部署到具体场景做后训练。国内几家头部公司都在走这条路——建数据工厂、采几万小时人类数据、训一个基座模型。</p>
+<p>AIR 走的是另一条：<strong>从第一天就在目标产线上学</strong>。</p>
+<p>操作员手把手带一遍，系统从这次演示里提取技能，大约一个月收敛到可独立运行。没有仿真、没有借来的数据集，训练数据全部来自这条线、这批零件、这个光照条件。</p>
+<p>公司的说法很直接：在仿真或借用数据上训练出来的模型，遇到某家工厂特有的零件、光照和布局就会失灵；从第一天就在真实产线上学，能更快补上这个差距。</p>
+<p>这个论点站得住。它解决了 sim-to-real gap 这个老大难——因为压根没有 sim。</p>
+<h2 id="03--98-和-90-这两个数字">03 · 98% 和 90% 这两个数字</h2>
+<p>公司称线缆处理任务可靠性 98%，并称制造商通常在 90% 以上才愿意把任务交给自动化。</p>
+<p>这两个数字放在一起，说明了一件行业里很少被量化的事：<strong>工业客户认可的自动化门槛不是 99%，是 90%。</strong></p>
+<p>这和消费电子、汽车电子的标准完全不同。产线上大量工位是“半自动 + 人工兜底”的组合，只要机器人能稳定吃掉九成的活，剩下的一成由人处理，整条线的效率就已经显著改善。追求 99.9% 反而会让成本指数上升。</p>
+<p>98% 距离 99% 还有一个百分点，但在一个具体工位上，这一个百分点可能就是“要不要留一个人看着”的分界。</p>
+<p>从研究原型到签下 OEM 合同的产线机，这家公司用了九个月。A 轮由 Faber 领投，TechShop、Look AI Ventures、Plug and Play、Vento 参与。2027 年计划拿 CE 认证，为更大范围的欧洲销售扫清合规障碍。</p>
+<h2 id="04--这条路线的问题在哪">04 · 这条路线的问题在哪</h2>
+<p>不能只讲优点。三条硬伤：</p>
+<p><strong>第一，换一个零件就重学一遍。</strong> 通用模型的价值恰恰在于迁移。只学一件事的代价是：客户下一条线要处理另一种线缆，可能又要一个月。</p>
+<p><strong>第二，一个月的学习期，客户得陪着。</strong> 这一个月里需要操作员在场示范，本质上是“人工带教”。如果客户不愿意投这个人力，方案就落不了地。</p>
+<p><strong>第三，98% 是单任务指标。</strong> 一台机器只干一件事，可靠性能做到 98%；一台机器干十件事，每件都 98% 就很难。工厂要的往往是“一个人顶三个工位”，不是“三个机器人各干一件事”。</p>
+<h2 id="05--两条路线可能不是二选一">05 · 两条路线可能不是二选一</h2>
+<p>把这两条路线摆在一起看，最有意思的不是谁对，是它们的<strong>成本结构不同</strong>。</p>
+<p>通用模型路线，前期投入极重（数据工厂、万卡算力、几万小时真机数据），边际成本极低——每多部署一台，摊薄就多一点。适合有资本、有规模的玩家。</p>
+<p>产线学习路线，前期投入极轻（一台机器、一个操作员、一个月），边际成本高——每多一个场景就要再教一次。适合小而专的场景，适合那些“等不起两年模型迭代”的客户。</p>
+<p>未来的现实形态，很可能是两条路线的混合：用通用模型做底座，用产线学习做最后一公里。</p>
+<p>这也是我们此前在讨论小鹏那套“车规级制造 + 五万平米数据工厂”时留下的话头——大规模预训练不是唯一答案，但它的对手也不是“什么都不训”。</p>
+<blockquote>
+<p>通用模型赌的是规模，</p>
+<p>产线学习赌的是速度。</p>
+<p>客户只关心一件事：下个月这条线能不能少一个人。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据 The Robotics Media 2026-11-28 报道（含 11 月 15 日 Humanoid Europe 2026 首发信息）整理。AIR 由三位分别来自 EPFL、苏黎世联邦理工与剑桥的博士创立；从研究原型到签下 OEM 合同的产线机历时九个月；A 轮由 Faber 领投，TechShop、Look AI Ventures、Plug and Play、Vento 参投；2027 年计划取得 CE 认证。「学习约一个月」「98% 可靠性」「制造商通常要求 90% 门槛」均为公司自述口径；样本量、测试时长与失败判定未公开。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/unitree-guardian-teleoperation/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">80 毫秒的遥操作，和一句「全自主」</h3></a><a href="/articles/engineai-awaken-hi/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">5 万小时的人类干活录像，换一个 90%</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.11.29 · 共 40 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>
