@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:37:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:03:48 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>7 分钟、15.7 公里：一架复合翼 eVTOL 跑完完整起落航线</title>
+      <link>https://corobot.com/articles/volant-ve25-five-traffic/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/volant-ve25-five-traffic/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <category>无人机</category>
+      <description>12 月 1 日，沃兰特 VE25-100 适航验证机 AC102 在自贡完成全球复合翼客运 eVTOL 首次有人驾驶五边飞行：离地 330 米、巡航 190 公里/时、飞行 15.7 公里、历时 7 分钟，完成垂直起降、悬停、正反向转换与协调转弯。</description>
+    </item>
+    <item>
+      <title>特斯拉进厂审厂，中国汽车供应链先交答卷</title>
+      <link>https://corobot.com/articles/tesla-supply-audit/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/tesla-supply-audit/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>据上海证券报 12 月 5 日报道，特斯拉机器人团队 2026 年三季度已赴拓普集团、三花智控、均胜电子等浙江车企供应链审厂，导向人形机器人量产定点。灵巧手约占整机价值量 20%–25%，若年产到百万台，对应 200 万至 300 万双手。</description>
+    </item>
+    <item>
+      <title>Uber 上第一台没有司机的现代电动车，在拉斯维加斯开跑</title>
+      <link>https://corobot.com/articles/motional-uber-vegas/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/motional-uber-vegas/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <category>自动驾驶</category>
+      <description>12 月 2 日，现代集团控股的 Motional 在拉斯维加斯把现代 IONIQ 5 无人 Robotaxi 挂上 Uber 商业运营，首批不足 12 台，需乘客在 App 内主动选择、不加价。Zoox 上月已同平台上线；Tesla 持有的 5000 辆牌照约在 12 月 18 日到期，尚未宣布启动。</description>
+    </item>
+    <item>
+      <title>第 100 个欧洲客户，一次又拿回 5000 台</title>
+      <link>https://corobot.com/articles/hai-5000-emea/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/hai-5000-emea/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <category>移动机器人</category>
+      <description>海柔创新在 EMEA 签下第 100 个仓储自动化项目，一家快时尚全球线上零售商复购 5000 多台 HaiPick Climb，落地东欧 100 万平方米新仓；2026 上半年全球订单超过 80% 来自老客户。</description>
+    </item>
+    <item>
+      <title>日本找人形机器人，先找了三家银行</title>
+      <link>https://corobot.com/articles/atom-japan-funding/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/atom-japan-funding/</guid>
+      <pubDate>Sat, 05 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>东京初创 Atom 拿到约 30 亿日元种子轮，ANRI、Beyond Next Ventures、JAFCO 共同领投；又与瑞穗、三井住友、三菱 UFJ 签下总额 45 亿日元授信额度。公司目标 2027 年年产 200 台，2030 年年产 1 万台。</description>
+    </item>
     <item>
       <title>降温的赛道里，最热的一笔钱</title>
       <link>https://corobot.com/articles/zhiyuan-60b-round/</link>
