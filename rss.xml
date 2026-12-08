@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:03:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:46:27 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>30 万一台、毛利 50%：车企卖机器人，先卖给门店</title>
+      <link>https://corobot.com/articles/xpeng-iron-price/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/xpeng-iron-price/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>何小鹏给出的数字：IRON 定价将超 30 万元（约 4.5 万美元），利润率可能约 50%，接近汽车业务四倍；约 98% 产能供外部商业伙伴，首份工作是门店导购与博物馆导览。计划 2027 年 1 月硬件量产，二季度正式发布。</description>
+    </item>
+    <item>
+      <title>年产 100 万台，需要全球六倍的谐波减速器</title>
+      <link>https://corobot.com/articles/optimus-harmonic-6x/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/optimus-harmonic-6x/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>特斯拉股东大会给出最激进的一份营收拆解：长期看 Optimus 贡献约 80% 收入、Cybercab 15%、其余业务 5%。弗里蒙特规划年产 100 万台，奥斯汀第二座机器人工厂已动工；而 100 万台需要约 1400 万个谐波减速器，是全球当前年产量约 6 倍。</description>
+    </item>
+    <item>
+      <title>港股挂牌五个月，扭头回 A 股递了辅导备案</title>
+      <link>https://corobot.com/articles/luoshi-a-plus-h/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/luoshi-a-plus-h/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>12 月 7 日，珞石机器人在山东证监局办理辅导备案，辅导券商国信证券。这家公司 2025 年 8 月主动终止 A 股计划转道港股，2026 年 7 月 9 日以 38 港元/股挂牌，五个月后重启 A 股，走的是 A+H 双平台。</description>
+    </item>
+    <item>
+      <title>2.05 米、100 公斤、能搬 50 公斤：一台往工地上走的机器人</title>
+      <link>https://corobot.com/articles/honghu-2-heavy/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/honghu-2-heavy/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 7 日，成都人形机器人创新中心发布鸿鹄贰号：身高 2.05 米、自重 100 公斤、74 个自由度、负载超 50 公斤，关节与躯干可 360° 全向回转；灵巧手电子皮肤 0.005 牛的感应精度、每平方厘米 10 万个感应单元。</description>
+    </item>
+    <item>
+      <title>一周 18 笔 56 亿，高盛却给最贵的那个打了卖出</title>
+      <link>https://corobot.com/articles/capital-split-week/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/capital-split-week/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>11 月 28 日至 12 月 4 日，国内机器人赛道公开融资至少 18 笔、约 56 亿元，智元以数十亿元领跑、估值越过 600 亿。同一周，高盛首次覆盖宇树给了「卖出」，目标价 347.1 元；摩根大通给 1060 元，两家差 713 元。</description>
+    </item>
     <item>
       <title>7 分钟、15.7 公里：一架复合翼 eVTOL 跑完完整起落航线</title>
       <link>https://corobot.com/articles/volant-ve25-five-traffic/</link>
