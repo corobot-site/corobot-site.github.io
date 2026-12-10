@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 02:46:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:02:22 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>摩根士丹利：2027 是部署拐点，2050 年市场或到 7.5 万亿美元</title>
+      <link>https://corobot.com/articles/morgan-stanley-2027-inflection/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/morgan-stanley-2027-inflection/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>摩根士丹利判断 2027 年是人形机器人从演示走向部署的拐点：小鹏计划 1 月启动 IRON 量产、二季度公开销售，目标年内数万台；特斯拉称首批外部工业客户约在 2027 年底；敏捷 Digit 5 年底全面上市。报告按 6 年更换周期估算，2050 年全球年收入可达 7.5 万亿美元、约 10 亿台被采用。</description>
+    </item>
+    <item>
+      <title>12 月 29 日之后，跑得快的机器人不能随便出海了</title>
+      <link>https://corobot.com/articles/legged-export-control/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/legged-export-control/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>商务部、海关总署 2026 年第 63 号公告把部分腿式机器人列入两用物项管制，12 月 29 日起实施。整机七项指标「任一达标」即受控：含电池总重 ≥80kg、-30℃ 或 55℃ 可稳定工作、具备电台或卫星通信、时速 ≥20km/h、续航 ≥15km、跳远 ≥60cm、攀越 ≥30cm；一体化关节则要扭矩 &gt;200N·m 且扭矩密度 &gt;100N·m/kg 同时满足。</description>
+    </item>
+    <item>
+      <title>Gino 1 批量出货：从 WAIC 亮相到发货只隔了不到五个月</title>
+      <link>https://corobot.com/articles/geekplus-gino-batch/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/geekplus-gino-batch/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>移动机器人</category>
+      <description>极智嘉（HKEX: 2590）宣布通用人形机器人 Gino 1 进入批量出货，距其在 WAIC 首次线下亮相不足五个月。产品不做单机 demo，而是直接投放到多家头部客户的真实仓库现场做全场景运营验证，用现场反馈迭代具身智能模型。</description>
+    </item>
+    <item>
+      <title>银河通用揭晓全尺寸人形，尹方鸣说 2026 相当于 2014 年的新能源车</title>
+      <link>https://corobot.com/articles/galbot-fullsize-2026/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/galbot-fullsize-2026/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 9 日银河通用 2026 全球生态大会，王鹤与尹方鸣共同揭晓新一代全尺寸双足人形机器人，未公布名称、参数与量产时间。同场发布银河星脑 AstraBrain 新版本、跨本体自适应真机强化学习算法 URA（复杂舞蹈调试从数周缩到 10 分钟内）、AstraBrain Agent 与开发平台银河七巧 Kitt。</description>
+    </item>
+    <item>
+      <title>珠海航展的 eVTOL 订单，第一次开始收钱</title>
+      <link>https://corobot.com/articles/evtol-paid-orders/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/evtol-paid-orders/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <category>无人机</category>
+      <description>天翎科拿下荷兰 AAMG 的 50 架 L600P 付款确认订单，这是国产 eVTOL 首个真正付钱的欧洲订单；国内累计签约超 300 架、金额超 60 亿元。览翌航空一场航展签 270 架，累计订单突破 1130 架。沃飞长空订单上千架、确定性近百架，成都工厂一期完工，2027 年投产年产 50 架。</description>
+    </item>
     <item>
       <title>30 万一台、毛利 50%：车企卖机器人，先卖给门店</title>
       <link>https://corobot.com/articles/xpeng-iron-price/</link>
