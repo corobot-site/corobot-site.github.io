@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:02:22 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:36:23 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>5 亿元单笔合同：优必选把「按台试用」推到了「按批采购」</title>
+      <link>https://corobot.com/articles/ubtech-500m-contract/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/ubtech-500m-contract/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 7 日优必选签下超 5 亿元人形机器人销售合同，标的为面向工业与服务场景的新一代产品，不是实验室展示机型。年末在手订单近 14 亿元，其中约 59% 来自各地数据采集中心；2026 年出货指引 6000–7000 台；Walker S3 供应链国产化率超 93%。</description>
+    </item>
+    <item>
+      <title>十秒钟一个关节：Ti5 把关节模组做成了流水线货</title>
+      <link>https://corobot.com/articles/ti5-joint-lines/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/ti5-joint-lines/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>12 月 11 日 Ti5 Robot 宣布其 10 条关节模组自动化装配线全部投产，每 90 秒下线一个成品关节，装配与检测全自动。精度零件、电机、装配、测试都在同一屋檐下，每件全检、可追溯到单颗螺栓，整机还要求通过 24 小时耐久跑机。</description>
+    </item>
+    <item>
+      <title>出货 2.2 万台，进厂「真干活」的不到一成</title>
+      <link>https://corobot.com/articles/humanoid-shipment-reality/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/humanoid-shipment-reality/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>2026 被称作人形机器人量产元年，但已出货的机器人大约八成用于数据积累、教育和商演，真正进入工业领域干活的可能不到一成。Counterpoint 数据：上半年全球 2.2 万台出货中，文娱商演与科教数采合计超六成，进入智能制造仅 12.8%。工信部口径上半年整机产量超 4 万台，2025 年全年约 2 万台。</description>
+    </item>
+    <item>
+      <title>贾跃亭的 FFR 交付了第一台工业人形，标价 12.99 万美元</title>
+      <link>https://corobot.com/articles/ffr-futurist-ultra/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/ffr-futurist-ultra/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 11 日，贾跃亭任 CEO 的 FF EAI Robotics Ecosystem（FFR）向美国工业设备服务商 Hodge Industrial Technologies 交付旗舰全尺寸人形 All New Futurist Ultra。174 厘米、58 公斤、51 个自由度，单臂负载 1 公斤，官网标价 12.99 万美元，约合 86.9 万元人民币。</description>
+    </item>
+    <item>
+      <title>大脑在升值，身体在贬值：人形机器人的定价缺口</title>
+      <link>https://corobot.com/articles/brain-body-price-gap/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/brain-body-price-gap/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>整机均价持续下移，G1 从前三季度 16.75 万元降到 15.59 万元，毛利率反而提升近 3 个百分点；同时算法岗年薪报到 300 万元。资本侧，10 月融资事件降至 33 起、约 101 亿元，较 6 月下降约 67%，单笔均值从 3.46 亿元掉到 1.36 亿元。2025 年至今至少 29 家机器人公司破产、解散或停运。</description>
+    </item>
     <item>
       <title>摩根士丹利：2027 是部署拐点，2050 年市场或到 7.5 万亿美元</title>
       <link>https://corobot.com/articles/morgan-stanley-2027-inflection/</link>
