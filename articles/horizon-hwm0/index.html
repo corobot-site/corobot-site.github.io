@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>地平线 HWM-0：拿人类第一视角视频，换机器人的手 · Corobot</title><meta name="description" content="12 月 9 日地平线机器人实验室发布第一代具身基座世界模型 HWM-0，用统一世界建模把具身理解、世界预测与动作预测塞进一个模型。训练数据 10.7 万小时，其中 9.8 万小时是人类第一视角视频，只有 7000 小时是真实机器人数据。DROID 八项真机任务平均进展分 75.75%，参与对比模型中第一。"><link rel="canonical" href="https://corobot.com/articles/horizon-hwm0/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="地平线 HWM-0：拿人类第一视角视频，换机器人的手 · Corobot"><meta property="og:description" content="12 月 9 日地平线机器人实验室发布第一代具身基座世界模型 HWM-0，用统一世界建模把具身理解、世界预测与动作预测塞进一个模型。训练数据 10.7 万小时，其中 9.8 万小时是人类第一视角视频，只有 7000 小时是真实机器人数据。DROID 八项真机任务平均进展分 75.75%，参与对比模型中第一。"><meta property="og:url" content="https://corobot.com/articles/horizon-hwm0/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="地平线 HWM-0：拿人类第一视角视频，换机器人的手 · Corobot"><meta name="twitter:description" content="12 月 9 日地平线机器人实验室发布第一代具身基座世界模型 HWM-0，用统一世界建模把具身理解、世界预测与动作预测塞进一个模型。训练数据 10.7 万小时，其中 9.8 万小时是人类第一视角视频，只有 7000 小时是真实机器人数据。DROID 八项真机任务平均进展分 75.75%，参与对比模型中第一。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.12.15 · 共 70 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.12.15 · 共 70 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">MODEL NOTE ｜ 具身智能</span></div><h1 class="title">地平线 HWM-0：拿人类第一视角视频，换机器人的手</h1><p class="deck">12 月 9 日地平线机器人实验室发布第一代具身基座世界模型 HWM-0，用统一世界建模把具身理解、世界预测与动作预测塞进一个模型。训练数据 10.7 万小时，其中 9.8 万小时是人类第一视角视频，只有 7000 小时是真实机器人数据。DROID 八项真机任务平均进展分 75.75%，参与对比模型中第一。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-12-15</span><span>阅读 8 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>人形机器人行业里最贵的东西，一直是数据。</p>
+<p>不是算力，不是模型结构，是「让机器人做一遍给你看」这件事。每一帧真机示教数据背后，都有一台机器、一个人、一段时间。</p>
+<p>地平线 HWM-0 的赌注是：这笔钱可以少花一个数量级。</p>
+<h2 id="01--数据账本里机器人只占-65">01 · 数据账本里，机器人只占 6.5%</h2>
+<p>HWM-0 的训练数据总共逾 10.7 万小时，拆开是这样：</p>
+<ul>
+<li>约 9.8 万小时：人类第一视角（egocentric）视频</li>
+<li>约 7000 小时：真实机器人数据，覆盖 15 款不同本体</li>
+<li>约 2200 小时：仿真数据</li>
+<li>另加约 1.2 亿条视觉语言问答监督</li>
+</ul>
+<p>机器人数据只占 6.5%。</p>
+<p>这个比例就是整篇技术报告的核心主张。人类每天在跟物理世界打交道——挂衣服、收餐具、拿东西、用工具——这些动作里包含了物体的运动规律和双手的协同模式。这些视频是免费的，量还极大。仿真是可控的，可以补多样性。真机数据贵，就只用它来提供运动与控制的监督信号。</p>
+<h2 id="02--一个具体任务把衣架穿进领口">02 · 一个具体任务：把衣架穿进领口</h2>
+<p>官方选来做展示的是挂衣服。</p>
+<p>这个任务选得很有讲究。它要求双臂协同（一只手稳住衣物，另一只手把衣架穿进领口），还要处理可变形物体——布料在交互过程中一直在动，衣领没稳住，衣架就穿不进去。</p>
+<p>这类技能过去只能靠真机反复示教。示教数据还有两个硬伤：绑定特定本体、绑定特定场景。换一台机器、换一个房间，往往要重采。</p>
+<p>HWM-0 的思路是把「任务意图、视觉动态、可执行动作」三件事在一个模型里对齐。技术报告的说法是：任务语义、视觉动态、共享任务空间的动作联合建模。</p>
+<p>「共享任务空间」这个设计值得注意——它把动作表示从「某个本体的关节角度」抽象成通用形式，同时保留各本体自己的控制信息。这是它能跨 15 款本体的原因。</p>
+<h2 id="03--成绩单领先但别只看领先">03 · 成绩单：领先，但别只看领先</h2>
+<ul>
+<li>RoboDojo Sim 平均任务成功率 40.89%，最佳对比模型 38.58%</li>
+<li>RoboTwin 2.0 平均 91.35%，LIBERO-Plus 94.2%</li>
+<li>RoboLab-120（120 项任务）52.0%，RoboCasa365（50 项厨房任务）64.1%</li>
+<li>DexJoCo-10 灵巧操作 77.5%，比最佳对比模型高 8.5 个百分点</li>
+<li>DROID 八项真机任务，平均任务进展分 75.75%，第一</li>
+</ul>
+<p>领先幅度要说实话：RoboDojo 上只高出 2.3 个百分点。Mind2Act World 更有意思——9000 局里成功 1553 局，总体成功率 17.26%，虽然对比模型最高只有 9.04%，但绝对数字说明这类「边想边做」的任务还远没解决。</p>
+<p>真正值得看的是趋势：技术报告提到，随着第一视角数据量增加，动作预测误差下降，闭环执行能力提升，而且增益能外推到训练分布之外。这句话如果成立，意味着「加视频就能变强」这条路是可扩展的。</p>
+<h2 id="04--它和银河通用那条路的分岔">04 · 它和银河通用那条路的分岔</h2>
+<p>同一周，银河通用发布了 AstraBrain 的新版本，同样强调世界动作模型（WAM）、同样强调跨本体。</p>
+<p>两家走的是同一条大河的两个支流：都承认真机数据太贵，都要用人类视频。差别在重心——银河通用把大脑、小脑、神经控制做成一整套「全脑」，卖的是机器人加持续进化的智能体；地平线先做基座模型，HWM-0 前面加了「第一代」，后面还配了 HWM-0-VL 这样的视觉语言衍生模型。</p>
+<p>地平线的位置比较特殊：它主业是智驾芯片和计算方案。做具身基座模型，往下可以接自己的算力平台。所以 HWM-0 除了技术意义，还有一个商业意义——它是给自家芯片找的第二个大场景。</p>
+<h2 id="05--一个必须打的问号">05 · 一个必须打的问号</h2>
+<p>所有这类模型的评测，目前都集中在仿真基准和少量真机任务上。</p>
+<p>DROID 是真机数据集，75.75% 是「任务进展分」而不是「成功率」——这两个指标的差别很大，进展分 75% 可能意味着任务做了一半多，但没做完。</p>
+<p>从「能挂衣服」到「在客户产线上连续 8 小时不出错」，中间还有很多东西没被评测覆盖：异常恢复、多机协同、长期稳定性。</p>
+<p>12 月 29 日，腿式机器人相关物项出口管制生效，其中包含「专门设计用于受控整机的训练软件」。模型这一层开始被纳入监管视野，这是 2026 年之前没有的情况。</p>
+<blockquote>
+<p>十万小时的视频，</p>
+<p>七千小时的机器，</p>
+<p>一个把人类的日常</p>
+<p>折算成机器人肌肉记忆的账本。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据 IT 之家 2026-12-09 报道、地平线机器人实验室 HWM-0 技术报告预览、电子发烧友 2026-12-10 转述官方发布、机器人网 2026-12-10 评测拆解整理。数据构成：总时长逾 10.7 万小时，含约 9.8 万小时人类第一视角视频、约 7000 小时真实机器人数据（覆盖 15 款本体形态）、约 2200 小时仿真数据，另加约 1.2 亿条视觉语言问答监督。评测：RoboDojo Sim 平均任务成功率 40.89%（最佳对比模型 38.58%）；Mind2Act World 9000 局成功 1553 局、总体 17.26%（对比模型最高 9.04%）；RoboTwin 2.0 平均 91.35%；LIBERO-Plus 94.2%；RoboLab-120 52.0%；RoboCasa365 64.1%；DexJoCo-10 77.5%；DROID 真机平均任务进展分 75.75%。HWM-0-VL 具身理解评测 79.26 分，夹爪机器人未来视频预测的指令遵循准确率 90%。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/path-robotics-ohio/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">估值 24.5 亿美元的焊接机器人，刚融完 3 亿就砸 1.5 亿扩产</h3></a><a href="/articles/brain-body-price-gap/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">大脑在升值，身体在贬值：人形机器人的定价缺口</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.12.15 · 共 70 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>

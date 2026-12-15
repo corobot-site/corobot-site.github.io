@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:36:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:56:33 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>启元第 10000 台下线，同一台机装箱出海</title>
+      <link>https://corobot.com/articles/qiyuan-overseas-first-batch/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/qiyuan-overseas-first-batch/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 13 日，一台刚下线的启元 T1 在蓝思完成装箱，随上纬新材旗下启元机器人的首批海外订单启运——同时也是第 10000 台下线。Q1、T1 已通过中国 CR、欧盟 CE、美国 UL 三地认证，取得全球首张人形机器人 UL3300 证书。公司把 2027 年定为「海外销售元年」。</description>
+    </item>
+    <item>
+      <title>估值 24.5 亿美元的焊接机器人，刚融完 3 亿就砸 1.5 亿扩产</title>
+      <link>https://corobot.com/articles/path-robotics-ohio/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/path-robotics-ohio/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 14 日，Path Robotics 宣布未来五年投资 1.5 亿美元在俄亥俄州哥伦布扩产，新增 750 个岗位。一个月前它刚完成 3 亿美元 E 轮，估值 24.5 亿美元。它的产品不是人形，是能自己看工件误差、实时调整的焊接机器人。</description>
+    </item>
+    <item>
+      <title>地平线 HWM-0：拿人类第一视角视频，换机器人的手</title>
+      <link>https://corobot.com/articles/horizon-hwm0/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/horizon-hwm0/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 9 日地平线机器人实验室发布第一代具身基座世界模型 HWM-0，用统一世界建模把具身理解、世界预测与动作预测塞进一个模型。训练数据 10.7 万小时，其中 9.8 万小时是人类第一视角视频，只有 7000 小时是真实机器人数据。DROID 八项真机任务平均进展分 75.75%，参与对比模型中第一。</description>
+    </item>
+    <item>
+      <title>戴盟拿数亿元：给机器人装上「手感」这门生意</title>
+      <link>https://corobot.com/articles/daimon-tactile-round/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/daimon-tactile-round/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>12 月 14 日，深圳戴盟机器人（Daimon Robotics）宣布完成数亿元战略融资，投入触觉感知模型、物理 AI 数据基础设施与海外扩张。产品线已覆盖传感器、数据采集系统和操作模型，股东名单里现在有 10 家大型产业公司。</description>
+    </item>
+    <item>
+      <title>北京给机器人出考题：一机到底、不许遥控、关门两小时</title>
+      <link>https://corobot.com/articles/beijing-humanoid-rules-2027/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/beijing-humanoid-rules-2027/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>12 月 14 日发布会：2027 北京亦庄人形机器人半马定档 4 月 18 日，取消备用机器人、每台须独立跑完全程；竞速组全面取消遥控，超越动作须靠算法自主完成；关门时间压缩到 2 小时。同日披露：2026 年北京人形机器人出货量全国第一，出货量与产值都实现不少于 100% 的增长，新培育 11 家产业链独角兽。</description>
+    </item>
     <item>
       <title>5 亿元单笔合同：优必选把「按台试用」推到了「按批采购」</title>
       <link>https://corobot.com/articles/ubtech-500m-contract/</link>
