@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:10:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:17:23 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>赛力斯把四足机器人放进客厅，但没告诉你价格</title>
+      <link>https://corobot.com/articles/seres-airob-brio/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/seres-airob-brio/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 17 日，赛力斯旗下物理 AI 品牌 AIROB 的首款消费级四足机器人 Brio 在火山引擎 FORCE 大会亮相：全机身「0 锐角曲面」、大五人格演化出的 8 种性格、长期记忆。但价格、重量、续航、自由度、出货时间全部未公布。</description>
+    </item>
+    <item>
+      <title>206 亿美元估值的「大脑」：π1 把任务时长做到 6 分 53 秒</title>
+      <link>https://corobot.com/articles/physical-intelligence-pi1/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/physical-intelligence-pi1/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 16 日，Physical Intelligence 完成超 15 亿美元融资，估值 206 亿美元——比五月的 115 亿美元几乎翻倍。同一时间它发布 π1：在自家评测里，机器人能连续推进任务 6 分 53 秒才掉到 50% 进度，前代 π0.7 只有 39 秒。同一批任务上，GPT-6.2 Astra 是 32 秒，Claude Fable 5.2 是 20 秒。</description>
+    </item>
+    <item>
+      <title>Optimus 周产 2000 台，中国供应链按十倍备产——但灵巧手还没人敢报年交付十万只</title>
+      <link>https://corobot.com/articles/optimus-supply-chain-10x/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/optimus-supply-chain-10x/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>渠道反馈，Optimus 出货节奏从 11 月约 1500 台/周升到 12 月约 2000 台/周；中国供应链预计 2026 年总产量 1 万至 2 万台，并正按最高 10 倍准备 2027 年产能。同时，国产灵巧手已下探到万元以内，触觉传感器从十万元级降到 199 元起——但没人官宣「年交付十万只」。</description>
+    </item>
+    <item>
+      <title>1.73 米、80 公斤，原地翻三周：众擎把空翻做成了量产件的体检</title>
+      <link>https://corobot.com/articles/engineai-t800-triple-flip/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/engineai-t800-triple-flip/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 19 日上午，众擎量产版 T800 完成「全球首例三周空翻」：1.73 米、75–80 公斤的整机原地腾空翻转 1080 度后落地。三天前，也就是 12 月 16 日，同一款机器人在郑州基地批量下线。动作纪录和量产节点凑在一周内，这件事的性质就变了。</description>
+    </item>
+    <item>
+      <title>3 亿美元订单、183 万美元成本：Digit 5 把「有条件」写在了合同里</title>
+      <link>https://corobot.com/articles/agility-digit5-orders/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/agility-digit5-orders/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月中旬的业务更新电话会上，Agility Robotics 披露：客户已订购超 3 亿美元的新一代 Digit 5，约合 1000 台。同期公司今年的成本约 1.83 亿美元，营收接近于零，股价却在上市后创下新高。订单是多年度、有条件的——条件写的是「机器人能做到什么」。</description>
+    </item>
     <item>
       <title>启元第 10000 台下线，同一台机装箱出海</title>
       <link>https://corobot.com/articles/qiyuan-overseas-first-batch/</link>
