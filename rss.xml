@@ -5,8 +5,48 @@
     <link>https://corobot.com/</link>
     <description>把 AI 带进物理世界。记录机械臂、移动底盘、无人机、自动驾驶与人形平台的已核实进展。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:17:23 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:39:20 GMT</lastBuildDate>
     <atom:link href="https://corobot.com/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>千小时无故障，和一条会造自己的产线</title>
+      <link>https://corobot.com/articles/x-humanoid-tianyi3-coexistence/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/x-humanoid-tianyi3-coexistence/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>产业与政策</category>
+      <description>12 月 19 日北京人形全球生态伙伴大会上，天轶 3.0 发布：千小时级平均无故障工作时间、2 米全空间作业覆盖、单臂 11 公斤负载。同一场会上直播连线中试基地——天轶正在组装天工 3.0 的部件。再加一条：5 年 30 亿元「共生计划」。</description>
+    </item>
+    <item>
+      <title>6% 到 44%：优必选让机器人边干边改错</title>
+      <link>https://corobot.com/articles/ubtech-thinker-rsi/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/ubtech-thinker-rsi/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>人形机器人</category>
+      <description>12 月 20 日，优必选发布 Thinker-RSI，把递归自我改进引入全身控制。Walker C1 用 Thinker-VLA 做抓放，加上 S2 调度和在线纠错后，成功率从 6% 提到 44%——22 次成功里有 10 次是任务中途自己纠回来的。技术报告挂在 arXiv（2612.18668）。</description>
+    </item>
+    <item>
+      <title>GPT-Ada 第一次把机器人控制写进「前沿能力」清单</title>
+      <link>https://corobot.com/articles/openai-gpt-ada-robotics/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/openai-gpt-ada-robotics/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 21 日，OpenAI 发布仅限受邀企业使用的 Voyager 计划，首个模型 GPT-Ada 与芯片设计、GPU 内核、理论物理并列，把机器人控制也算作「前沿能力」。在 RoboColiseum II 上，它未经任何赛前练习拿到 58.4 分，Gemini 4 Neon 24.4、Claude Fable 5.2 只有 18.3。</description>
+    </item>
+    <item>
+      <title>80 万台电机从一家公司发出：人形机器人的第一笔真钱花在哪</title>
+      <link>https://corobot.com/articles/leisai-frameless-motor-orders/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/leisai-frameless-motor-orders/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>核心零部件</category>
+      <description>雷赛智能披露：2026 年无框力矩电机在手订单超 100 万台，全年交付预计 80–90 万台，月产能已达 15 万台，正在往年产 300 万台扩建。关节模组（谐波、行星、一体轮）在手订单超 6 万台。上一年度，这家公司的无框电机交付量还只有 12 万台。</description>
+    </item>
+    <item>
+      <title>Atlas 在起亚工厂干了一周的活：一个大脑，跑完一整条流程</title>
+      <link>https://corobot.com/articles/boston-dynamics-atlas-hmgma/</link>
+      <guid isPermaLink="true">https://corobot.com/articles/boston-dynamics-atlas-hmgma/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>具身智能</category>
+      <description>12 月 21 日，波士顿动力公布 Atlas 在 Hyundai Metaplant America 的一周验证部署：读 MES 工单、找到并扫描零件条码、搬运、插入、回报状态、处理异常——全由同一套 VLM-VLA 架构完成。任务时长超过 20 分钟，每次排 10 到 20 个汽车内饰件。</description>
+    </item>
     <item>
       <title>赛力斯把四足机器人放进客厅，但没告诉你价格</title>
       <link>https://corobot.com/articles/seres-airob-brio/</link>

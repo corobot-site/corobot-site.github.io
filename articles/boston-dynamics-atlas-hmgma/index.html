@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Atlas 在起亚工厂干了一周的活：一个大脑，跑完一整条流程 · Corobot</title><meta name="description" content="12 月 21 日，波士顿动力公布 Atlas 在 Hyundai Metaplant America 的一周验证部署：读 MES 工单、找到并扫描零件条码、搬运、插入、回报状态、处理异常——全由同一套 VLM-VLA 架构完成。任务时长超过 20 分钟，每次排 10 到 20 个汽车内饰件。"><link rel="canonical" href="https://corobot.com/articles/boston-dynamics-atlas-hmgma/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="Atlas 在起亚工厂干了一周的活：一个大脑，跑完一整条流程 · Corobot"><meta property="og:description" content="12 月 21 日，波士顿动力公布 Atlas 在 Hyundai Metaplant America 的一周验证部署：读 MES 工单、找到并扫描零件条码、搬运、插入、回报状态、处理异常——全由同一套 VLM-VLA 架构完成。任务时长超过 20 分钟，每次排 10 到 20 个汽车内饰件。"><meta property="og:url" content="https://corobot.com/articles/boston-dynamics-atlas-hmgma/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Atlas 在起亚工厂干了一周的活：一个大脑，跑完一整条流程 · Corobot"><meta name="twitter:description" content="12 月 21 日，波士顿动力公布 Atlas 在 Hyundai Metaplant America 的一周验证部署：读 MES 工单、找到并扫描零件条码、搬运、插入、回报状态、处理异常——全由同一套 VLM-VLA 架构完成。任务时长超过 20 分钟，每次排 10 到 20 个汽车内饰件。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.12.23 · 共 80 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.12.23 · 共 80 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">DEPLOYMENT NOTE ｜ 具身智能</span></div><h1 class="title">Atlas 在起亚工厂干了一周的活：一个大脑，跑完一整条流程</h1><p class="deck">12 月 21 日，波士顿动力公布 Atlas 在 Hyundai Metaplant America 的一周验证部署：读 MES 工单、找到并扫描零件条码、搬运、插入、回报状态、处理异常——全由同一套 VLM-VLA 架构完成。任务时长超过 20 分钟，每次排 10 到 20 个汽车内饰件。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-12-23</span><span>阅读 7 分钟</span><a class="tag" href="/channels/embodied/" style="text-decoration:none;">具身智能</a></div><div class="body"><p>人形机器人行业有一条长久的分界线：能演示的，和能干活的。</p>
+<p>Atlas 这次站到了后者那一边。</p>
+<h2 id="01--一周每次-20-多分钟">01 · 一周，每次 20 多分钟</h2>
+<p>地点是现代汽车集团在美国的 Metaplant America 工厂，任务是「排件」（sequencing）——把汽车内饰件按装配顺序排好，送到产线。</p>
+<p>时间：部署一周。
+单次作业时长：<strong>超过 20 分钟</strong>。
+每次处理：10 到 20 个零件。</p>
+<p>这三个数字放在一起，构成了一个行业里少见的组合。绝大多数人形机器人的公开演示，时长在几十秒到两三分钟之间。20 分钟是另一个量级——它意味着机器人要在这一段时间里持续保持状态，中途不能因为一次抓空就把整段作废。</p>
+<h2 id="02--一个大脑跑完整条流程">02 · 一个大脑跑完整条流程</h2>
+<p>技术上的关键句是：<strong>全流程由单一的 VLM-VLA 架构执行</strong>。</p>
+<p>VLM 是视觉语言模型，负责读懂图像和指令；VLA 是视觉-语言-动作模型，负责把理解转成动作。「单一架构」的意思是：不是一堆程序互相交接，而是一个模型从头管到尾。</p>
+<p>这条流程具体要走过多少步：</p>
+<ol>
+<li>解析制造执行系统（MES）的工单，确定下一个该排哪个零件</li>
+<li>定位零件，插入前先扫描条码</li>
+<li>搬运、插入</li>
+<li>核验完成情况，回报状态给 MES</li>
+<li>途中处理异常</li>
+</ol>
+<p>第 5 项里官方点了三个动作：把掉在地上的零件捡起来、放到指定的废弃架、以及<strong>有人在两米内靠近时安全暂停</strong>。</p>
+<p>这三件事是工厂验收的真正门槛。产线不是实验室，地面会有掉落的零件，人会随时走过。一个不能处理这些的机器人，哪怕抓取成功率 95%，也进不了车间。</p>
+<h2 id="03--为什么长程比灵巧更难">03 · 为什么「长程」比「灵巧」更难</h2>
+<p>行业里过去两年在死磕灵巧操作——拧螺丝、插线、叠衣服。这些是「单步难」。</p>
+<p>长程任务是另一种难：<strong>20 分钟里，误差会累积</strong>。</p>
+<p>单步 95% 成功率，连做 20 步，整体成功率只剩 36%。这就是长程任务的核心矛盾——不是每一步都要更准，而是系统必须具备「中途发现偏了、改回来」的能力。</p>
+<p>波士顿动力把这份报告命名为《Actions and Agents for Long-Horizon Work》，「Agents」这个词是重点。它暗示的不是一个执行器，而是一个会规划、会检查、会恢复的智能体。</p>
+<p>这和优必选同一周发布的 Thinker-RSI 在思路上撞了——都是「预测—执行—复查」的循环，只是波士顿动力把它藏在了一个统一的模型里，优必选把它拆成了三层架构。</p>
+<h2 id="04--现代汽车这张牌">04 · 现代汽车这张牌</h2>
+<p>值得回头看的是这段关系的长度。</p>
+<p>现代汽车集团 2021 年收购波士顿动力，2025 年起 Atlas 开始在现代的工厂里做训练作业。到现在，Atlas 在 HMGMA 完成了端到端的排件验证。</p>
+<p>这是一条很少见的路径：<strong>先有客户，再做产品</strong>。</p>
+<p>绝大多数人形机器人公司是反过来的——先做出本体，再去找场景，找到了再改设计。波士顿动力的顺序是：工厂先提出需求（招不到人、节拍要求、安全规范），机器人按这些约束设计。</p>
+<p>这也解释了为什么 Atlas 的宣传口径一直很克制：不讲能跑多快，只讲能干多久、能不能接入 MES。</p>
+<h2 id="05--一周验证之后">05 · 一周验证之后</h2>
+<p>必须说清楚，这是一次 POC，不是量产部署。</p>
+<p>一周的验证能证明技术路线成立，证明不了三件事：连续运行三个月会不会出问题、多台协同会不会打架、维护成本到底多少。</p>
+<p>但方向是清楚的。2025 年行业还在争论人形机器人「先做身体还是先做大脑」，2026 年底的答案逐渐变成：<strong>两个都得有，而且要在一个模型里握手</strong>。</p>
+<blockquote>
+<p>二十分钟，</p>
+<p>十几个零件，</p>
+<p>一个会捡起自己掉的东西、</p>
+<p>也会在人靠近时停下的模型——</p>
+<p>这才叫上岗。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据波士顿动力 2026-12-21 发布的《Actions and Agents for Long-Horizon Work》、现代汽车集团 2026-12-17 Tech Talk《End-to-End Sequencing at Hyundai Motor Group Metaplant America》，及 SMF Clearinghouse 2026-12-21 的事实核查整理。要点：Atlas 在现代汽车集团 Metaplant America（HMGMA）完成为期一周的验证部署（POC），每次排布 10–20 个汽车内饰件，单个作业时长超过 20 分钟。全流程由单一 VLM-VLA 架构执行：解析制造执行系统（MES）工单确定下一个零件、定位并扫描零件条码后再插入、核验完成并回传状态给 MES、处理异常（捡起掉落的零件、放到指定废弃架、有人在两米内靠近时安全暂停）。VLM 指视觉语言模型（读懂图像与指令），VLA 指视觉-语言-动作模型（把理解转成动作）。此前 Atlas 已用于现代汽车部分训练作业。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/openai-gpt-ada-robotics/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">GPT-Ada 第一次把机器人控制写进「前沿能力」清单</h3></a><a href="/articles/seres-airob-brio/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">EMBODIED AI</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">赛力斯把四足机器人放进客厅，但没告诉你价格</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.12.23 · 共 80 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>

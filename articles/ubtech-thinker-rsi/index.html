@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>6% 到 44%：优必选让机器人边干边改错 · Corobot</title><meta name="description" content="12 月 20 日，优必选发布 Thinker-RSI，把递归自我改进引入全身控制。Walker C1 用 Thinker-VLA 做抓放，加上 S2 调度和在线纠错后，成功率从 6% 提到 44%——22 次成功里有 10 次是任务中途自己纠回来的。技术报告挂在 arXiv（2612.18668）。"><link rel="canonical" href="https://corobot.com/articles/ubtech-thinker-rsi/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#F4F0E8"><meta property="og:type" content="article"><meta property="og:site_name" content="Corobot"><meta property="og:title" content="6% 到 44%：优必选让机器人边干边改错 · Corobot"><meta property="og:description" content="12 月 20 日，优必选发布 Thinker-RSI，把递归自我改进引入全身控制。Walker C1 用 Thinker-VLA 做抓放，加上 S2 调度和在线纠错后，成功率从 6% 提到 44%——22 次成功里有 10 次是任务中途自己纠回来的。技术报告挂在 arXiv（2612.18668）。"><meta property="og:url" content="https://corobot.com/articles/ubtech-thinker-rsi/"><meta property="og:image" content="https://corobot.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="6% 到 44%：优必选让机器人边干边改错 · Corobot"><meta name="twitter:description" content="12 月 20 日，优必选发布 Thinker-RSI，把递归自我改进引入全身控制。Walker C1 用 Thinker-VLA 做抓放，加上 S2 调度和在线纠错后，成功率从 6% 提到 44%——22 次成功里有 10 次是任务中途自己纠回来的。技术报告挂在 arXiv（2612.18668）。"><meta name="twitter:image" content="https://corobot.com/og-image.png"><link rel="stylesheet" href="/_astro/Base.BL8izRbo.css"></head><body><div class="wide"><div class="topbar"><span>ISSUE 001 · COROBOT.COM</span><span class="upd">创刊 2026 / 11 / 17<br>更新至 2026.12.23 · 共 80 篇</span></div><header class="masthead"><a class="logotype" href="/">COROBOT</a><span class="slogan">把 AI 带进物理世界</span></header><nav><a href="/cover/">封面故事</a><a href="/latest/">最新资讯</a><a href="/#brief">每日快讯</a><a href="/atlas/">机器人图鉴</a><span class="nav-upd">更新至 2026.12.23 · 共 80 篇</span></nav></div><main class="wrap"><div class="kicker"><span class="bar"></span><span class="txt">MODEL NOTE ｜ 人形机器人</span></div><h1 class="title">6% 到 44%：优必选让机器人边干边改错</h1><p class="deck">12 月 20 日，优必选发布 Thinker-RSI，把递归自我改进引入全身控制。Walker C1 用 Thinker-VLA 做抓放，加上 S2 调度和在线纠错后，成功率从 6% 提到 44%——22 次成功里有 10 次是任务中途自己纠回来的。技术报告挂在 arXiv（2612.18668）。</p><div class="byline"><span>文 / Corobot 编辑部</span><span>2026-12-23</span><span>阅读 8 分钟</span><a class="tag" href="/channels/humanoid/" style="text-decoration:none;">人形机器人</a></div><div class="body"><p>6%。</p>
+<p>这是 Walker C1 用纯 VLA 做抓放任务的成功率。换句话说，十六次里只能成一次。</p>
+<p>加上一层调度和在线纠错之后，44%。</p>
+<h2 id="01--三层架构和一个停下来看一眼的动作">01 · 三层架构，和一个「停下来看一眼」的动作</h2>
+<p>Thinker-RSI 把系统切成三层：</p>
+<ul>
+<li><strong>S0</strong>：底层全身控制，管关节怎么动</li>
+<li><strong>S1</strong>：技能层，装的是 VLA、世界模型、Text2Motion 这些具体本领</li>
+<li><strong>S2</strong>：智能体层，负责规划、记忆、检查</li>
+</ul>
+<p>关键在于 S2 干了什么。机器人执行动作前，世界模型把候选动作解码成未来 6 个时刻的多视角画面；S2 看着这些预测，决定「先执行几步、什么时候停下来复查」；执行中再用实测画面对比预测，发现偏了就纠。</p>
+<p>这套「预测—执行—复查」的循环，本质上是把人类干活时的那个习惯程序化了：<strong>做两步，瞄一眼，不对就改</strong>。</p>
+<h2 id="02--44-里有一半是自己救回来的">02 · 44% 里，有一半是「自己救回来的」</h2>
+<p>论文里的数据比新闻稿更硬。</p>
+<p>Walker C1 的三类子任务：</p>
+<table>
+<thead>
+<tr>
+<th>任务</th>
+<th>纯 S1+S0</th>
+<th>加 S2</th>
+<th>其中首试成功</th>
+<th>其中中途恢复</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1 占位放置</td>
+<td>3/20</td>
+<td>12/20</td>
+<td>9</td>
+<td>3</td>
+</tr>
+<tr>
+<td>T2 定向抓取</td>
+<td>0/20</td>
+<td>7/20</td>
+<td>2</td>
+<td>5</td>
+</tr>
+<tr>
+<td>T3</td>
+<td>0/10</td>
+<td>3/10</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p>合计 22/50 成功，<strong>其中 10 次包含 episode 内的自我纠正</strong>。</p>
+<p>T2 那行最能说明问题：从 0/20 到 7/20，7 次成功里有 5 次是第一次抓错了、中途改回来的。这意味着系统的价值不在于「一次抓对」，而在于「抓错了还能救」。</p>
+<p>对工业现场来说，这个差别是决定性的。一次抓错就报废，等于每次失败都要赔钱；抓错能救回来，失败就只是一次额外耗时。</p>
+<h2 id="03--失败归因一半栽在下半身">03 · 失败归因：一半栽在下半身</h2>
+<p>论文给了失败分类，这个数据比成功率更有信息量：</p>
+<ul>
+<li>下肢不稳：约 50%</li>
+<li>策略执行时间过长：20%</li>
+<li>agent 引导移动时碰撞：15%</li>
+<li>系统故障：10%</li>
+<li>其他：5%</li>
+</ul>
+<p>一半的失败来自下半身。这解释了优必选为什么把「全身协同」当成这套框架的另一半——针对「伸手抓取—俯身提篮—起身搬运」这类动作，S2 先根据提手的三维位置反推走多远、蹲多低，再由动作生成模型输出全身轨迹。</p>
+<p>效果：仿真下蹲测试中，手腕平均位置误差从 36.33 厘米降到 3.41 厘米——<strong>误差缩小到原来的十分之一</strong>。真机 10 次测试，7 次完成从桌面抓放到走近篮子、提篮起身的连续动作。</p>
+<p>上肢再灵巧，腿站不稳，活还是干不成。</p>
+<h2 id="04--世界模型带来的-15-个百分点">04 · 世界模型带来的 15 个百分点</h2>
+<p>Thinker-WM 走的是「动作到视频」路线。加上它之后：</p>
+<ul>
+<li>RoboDojo：29% → 33%（加深度预测到 45%）</li>
+<li>RoboColiseum：14% → 32%</li>
+<li>DexJoCo：55% → 65%</li>
+</ul>
+<p>三项都超过 15 个百分点。RoboColiseum 从 14% 翻到 32%，翻了一倍多。</p>
+<p>值得注意的是「加深度预测」这一档。RGB 只能告诉机器人「看起来像什么」，深度告诉它「离多远」。预测未来画面时，缺了深度这一维，机器人对距离的判断就飘。这个细节说明，世界模型的价值不只在「猜得准」，更在「猜得有用」。</p>
+<h2 id="05--这条路的代价">05 · 这条路的代价</h2>
+<p>Token 消耗是个不能回避的问题。论文提到，每次成功 episode 的 S2 调用在 23 到 25 次、token 在 115 万到 138 万之间。加深度预测提升成功率的同时，token 从 118 万涨到 138 万。</p>
+<p>一个任务一百多万 token，云端推理的成本摆在那儿。这也解释了优必选为什么强调「S2 token 用量、调用次数、完成时间在三项任务上都随开发迭代下降」——他们知道这是商业化的关键变量。</p>
+<p>递归自我改进的另一面是数据依赖。Policy RSI 用的是「经验证的子任务片段」，也就是说，系统必须先失败足够多次，才能攒出训练数据。冷启动阶段仍然难。</p>
+<blockquote>
+<p>抓十六次成一次，</p>
+<p>到抓两次成一次；</p>
+<p>而中间救回来的那五次，</p>
+<p>才是机器人真正开始「会干活」的地方。</p>
+<p>— Corobot Editorial Note</p>
+</blockquote>
+<div class="source-note">本文依据新浪科技 2026-12-20 报道、腾讯新闻（IT 之家）2026-12-20 报道、Pandaily 2026-12-21 报道，以及 arXiv 论文 2612.18668《Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot》正文数据整理。架构：S2 智能体层负责规划、记忆、检查；S1 技能层含 VLA、世界模型、Text2Motion；S0 负责底层全身控制。双环递归：Harness RSI 迭代校验标准与恢复策略，Policy RSI 用验证过的子任务片段训练 S1。世界模型 Thinker-WM 走 Action2Video，把候选动作解码成未来 6 个时刻的多视角画面。基准：RoboDojo 29%→33%（加深度预测 45%）、RoboColiseum 14%→32%、DexJoCo 55%→65%。真机：Walker C1 抓放 6%→44%（22/50 成功，其中 10 次含 episode 内恢复）；Cruzr S2 从不同起点做 20 次导航与工件放置，成功 17 次。论文表 10：T1 占位放置 3/20→12/20（首试 9、恢复 3）；T2 定向抓取 0/20→7/20（首试 2、恢复 5）；T3 0/10→3/10。失败归因：下肢不稳约占一半，策略执行过长 20%，agent 引导移动中碰撞 15%，系统故障 10%。全身协同：仿真下蹲测试手腕平均位置误差 36.33cm→3.41cm；S0 经 Policy RSI 训练后 5 条测试轨迹仿真完成率 40%→100%，上身关节角度误差降 36.7%。</div><div class="reprint">转载声明：本站内容分两类：编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接，不转载全文。转载本站原创内容请保留署名「Corobot 编辑部」及原文链接，商业使用请联系 hello@corobot.com；若权利人认为本站引用不当，来信即删。</div></div><div style="margin-top:44px;padding-bottom:10px;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline;"><span style="font-family:'Source Han Serif CN',serif;font-weight:600;font-size:17px;letter-spacing:1px;">接着读</span><span style="font-size:10.5px;letter-spacing:1.4px;color:var(--ink-faint);">NEXT</span></div><a href="/articles/engineai-t800-triple-flip/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">HUMANOID</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">1.73 米、80 公斤，原地翻三周：众擎把空翻做成了量产件的体检</h3></a><a href="/articles/agility-digit5-orders/" style="display:block;padding:16px 0;border-bottom:1px solid var(--rule);text-decoration:none;"><div style="font-size:10.5px;letter-spacing:1.4px;color:var(--accent);">HUMANOID</div><h3 style="margin:8px 0 0;font-family:'Source Han Serif CN',serif;font-weight:600;font-size:18px;line-height:1.5;letter-spacing:0.6px;">3 亿美元订单、183 万美元成本：Digit 5 把「有条件」写在了合同里</h3></a><section class="sub"><h3>每周一封周报</h3><p>只留技术要点与出处，不发通稿。</p><form><input type="email" placeholder="你的邮箱"><button type="button">订阅</button></form></section></main><footer><div class="wrap"><a class="foot-logo" href="/" style="display:block;text-decoration:none;color:inherit;">COROBOT</a><div class="foot-meta"><span>第 001 期 · 2026 年 11 月 17 日</span><span>更新至 2026.12.23 · 共 80 篇</span><span>COROBOT.COM</span></div><div class="foot-legal">转载声明：本站内容分两类——编辑部原创的观察与评述，以及引用第三方报道的事实摘要。引用处均标注原始来源并给出链接；不转载全文，不替代原报道。</div></div></footer></body></html>
